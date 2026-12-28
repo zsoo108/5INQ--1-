@@ -1,5 +1,7 @@
 # GEM — Global Export Management
 
+[**GEM 사이트 바로가기 ↗**](https://5inq-zsoo.streamlit.app/)
+
 화장품 수출 예측 및 생산 계획 지원 서비스다.
 
 20개국·8개 HS 제품의 한국 수출금액을 예측하고 2027Q1~Q4 매출·수요 비교를 제공한다.
